@@ -1,0 +1,6 @@
+# Ignore temporary files
+*.tmp
+*.log
+
+# Ignore Power BI cache files
+*.pbix.local
